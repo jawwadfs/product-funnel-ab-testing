@@ -1,0 +1,283 @@
+{
+  "cookie_cats": {
+    "experiment": "Cookie Cats Gate Placement (Control: gate_30 vs Treatment: gate_40)",
+    "power_calculation": {
+      "baseline_ret7": 0.19,
+      "mde_abs": 0.01,
+      "alpha": 0.05,
+      "power": 0.8,
+      "required_n_per_arm": 24641,
+      "actual_n_per_arm": [
+        44700,
+        45489
+      ]
+    },
+    "srm_check_50_50": {
+      "observed": [
+        44700,
+        45489
+      ],
+      "expected": [
+        45094.5,
+        45094.5
+      ],
+      "chi2": 6.9024,
+      "p_value": 0.00860799,
+      "srm_detected": true
+    },
+    "outlier_note": "Detected 1 extreme outlier in gate_30 with sum_gamerounds=49854.",
+    "retention_1": {
+      "n_control": 44700,
+      "conv_control": 20034,
+      "rate_control": 0.448188,
+      "n_treat": 45489,
+      "conv_treat": 20119,
+      "rate_treat": 0.442283,
+      "abs_diff": -0.005905,
+      "ci_95_abs": [
+        -0.012392,
+        0.000582
+      ],
+      "rel_lift_pct": -1.318,
+      "z_stat": -1.7841,
+      "p_value_z": 0.0744097,
+      "chi2_stat": 3.183,
+      "p_value_chi2": 0.0744097
+    },
+    "retention_7": {
+      "n_control": 44700,
+      "conv_control": 8502,
+      "rate_control": 0.190201,
+      "n_treat": 45489,
+      "conv_treat": 8279,
+      "rate_treat": 0.182,
+      "abs_diff": -0.008201,
+      "ci_95_abs": [
+        -0.013282,
+        -0.003121
+      ],
+      "rel_lift_pct": -4.312,
+      "z_stat": -3.1644,
+      "p_value_z": 0.00155425,
+      "chi2_stat": 10.0132,
+      "p_value_chi2": 0.00155425
+    },
+    "guardrail_gamerounds_raw": {
+      "mean_gate_30": 52.456,
+      "mean_gate_40": 51.299,
+      "welch_t": -0.8854,
+      "p_value": 0.375924
+    },
+    "guardrail_gamerounds_clean": {
+      "welch_t": -0.0634,
+      "p_value": 0.949469,
+      "mean_control": 51.342,
+      "mean_treat": 51.299,
+      "diff_means": -0.043,
+      "bootstrap_ci_95": [
+        -1.365,
+        1.307
+      ],
+      "p_value_boot": 0.965
+    },
+    "segment_ret7_breakdown": [
+      {
+        "segment": "0-9 rounds",
+        "n_control": 16835,
+        "conv_control": 285,
+        "rate_control": 0.016929,
+        "n_treat": 17402,
+        "conv_treat": 293,
+        "rate_treat": 0.016837,
+        "abs_diff": -9.2e-05,
+        "ci_95_abs": [
+          -0.002822,
+          0.002638
+        ],
+        "rel_lift_pct": -0.543,
+        "z_stat": -0.066,
+        "p_value_z": 0.947405,
+        "chi2_stat": 0.0044,
+        "p_value_chi2": 0.947405
+      },
+      {
+        "segment": "10-29 rounds",
+        "n_control": 11209,
+        "conv_control": 909,
+        "rate_control": 0.081096,
+        "n_treat": 11474,
+        "conv_treat": 842,
+        "rate_treat": 0.073383,
+        "abs_diff": -0.007712,
+        "ci_95_abs": [
+          -0.014662,
+          -0.000762
+        ],
+        "rel_lift_pct": -9.51,
+        "z_stat": -2.1758,
+        "p_value_z": 0.0295685,
+        "chi2_stat": 4.7342,
+        "p_value_chi2": 0.0295685
+      },
+      {
+        "segment": "30-39 rounds",
+        "n_control": 3090,
+        "conv_control": 486,
+        "rate_control": 0.157282,
+        "n_treat": 2786,
+        "conv_treat": 437,
+        "rate_treat": 0.156856,
+        "abs_diff": -0.000426,
+        "ci_95_abs": [
+          -0.019057,
+          0.018206
+        ],
+        "rel_lift_pct": -0.271,
+        "z_stat": -0.0448,
+        "p_value_z": 0.964271,
+        "chi2_stat": 0.002,
+        "p_value_chi2": 0.964271
+      },
+      {
+        "segment": "40+ rounds",
+        "n_control": 13566,
+        "conv_control": 6822,
+        "rate_control": 0.502875,
+        "n_treat": 13827,
+        "conv_treat": 6707,
+        "rate_treat": 0.485065,
+        "abs_diff": -0.017809,
+        "ci_95_abs": [
+          -0.029649,
+          -0.005969
+        ],
+        "rel_lift_pct": -3.542,
+        "z_stat": -2.9477,
+        "p_value_z": 0.00320161,
+        "chi2_stat": 8.6889,
+        "p_value_chi2": 0.00320161
+      }
+    ]
+  },
+  "marketing_ab": {
+    "experiment": "Marketing Ad Campaign (Control: psa vs Treatment: ad)",
+    "power_calculation": {
+      "baseline_conv": 0.0179,
+      "mde_abs": 0.005,
+      "alpha": 0.05,
+      "power": 0.8,
+      "required_n_per_arm": 12547,
+      "actual_n_psa": 23524,
+      "actual_n_ad": 564577
+    },
+    "srm_check_96_4": {
+      "observed": [
+        564577,
+        23524
+      ],
+      "expected": [
+        564577.0,
+        23524.0
+      ],
+      "chi2": 0.0,
+      "p_value": 0.999788,
+      "srm_detected": false
+    },
+    "conversion": {
+      "n_control": 23524,
+      "conv_control": 420,
+      "rate_control": 0.017854,
+      "n_treat": 564577,
+      "conv_treat": 14423,
+      "rate_treat": 0.025547,
+      "abs_diff": 0.007692,
+      "ci_95_abs": [
+        0.005951,
+        0.009434
+      ],
+      "rel_lift_pct": 43.085,
+      "z_stat": 7.3701,
+      "p_value_z": 1.7053e-13,
+      "chi2_stat": 54.3181,
+      "p_value_chi2": 1.70528e-13
+    },
+    "segment_by_ads_quartile": [
+      {
+        "segment": "Q1 (Lowest)",
+        "n_control": 6582,
+        "conv_control": 13,
+        "rate_control": 0.001975,
+        "n_treat": 141938,
+        "conv_treat": 335,
+        "rate_treat": 0.00236,
+        "abs_diff": 0.000385,
+        "ci_95_abs": [
+          -0.000717,
+          0.001487
+        ],
+        "rel_lift_pct": 19.498,
+        "z_stat": 0.6317,
+        "p_value_z": 0.527571,
+        "chi2_stat": 0.3991,
+        "p_value_chi2": 0.527571
+      },
+      {
+        "segment": "Q2",
+        "n_control": 6019,
+        "conv_control": 38,
+        "rate_control": 0.006313,
+        "n_treat": 144957,
+        "conv_treat": 744,
+        "rate_treat": 0.005133,
+        "abs_diff": -0.001181,
+        "ci_95_abs": [
+          -0.003215,
+          0.000854
+        ],
+        "rel_lift_pct": -18.703,
+        "z_stat": -1.2505,
+        "p_value_z": 0.211124,
+        "chi2_stat": 1.5637,
+        "p_value_chi2": 0.211124
+      },
+      {
+        "segment": "Q3",
+        "n_control": 5274,
+        "conv_control": 66,
+        "rate_control": 0.012514,
+        "n_treat": 137483,
+        "conv_treat": 1631,
+        "rate_treat": 0.011863,
+        "abs_diff": -0.000651,
+        "ci_95_abs": [
+          -0.003705,
+          0.002403
+        ],
+        "rel_lift_pct": -5.202,
+        "z_stat": -0.428,
+        "p_value_z": 0.668619,
+        "chi2_stat": 0.1832,
+        "p_value_chi2": 0.668619
+      },
+      {
+        "segment": "Q4 (Highest)",
+        "n_control": 5649,
+        "conv_control": 303,
+        "rate_control": 0.053638,
+        "n_treat": 140199,
+        "conv_treat": 11713,
+        "rate_treat": 0.083546,
+        "abs_diff": 0.029908,
+        "ci_95_abs": [
+          0.023857,
+          0.035959
+        ],
+        "rel_lift_pct": 55.759,
+        "z_stat": 8.0155,
+        "p_value_z": 1.11022e-15,
+        "chi2_stat": 64.2486,
+        "p_value_chi2": 1.0967e-15
+      }
+    ]
+  }
+}

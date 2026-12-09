@@ -1,0 +1,22 @@
+{
+  "total_events": 20692840,
+  "event_counts": {
+    "view": 9657821,
+    "cart": 5768333,
+    "remove_from_cart": 3979679,
+    "purchase": 1287007
+  },
+  "session_totals": {
+    "sessions": 4552813,
+    "view": 4292298,
+    "cart": 992485,
+    "remove_from_cart": 488062,
+    "purchase": 156574,
+    "view_to_cart": 791270,
+    "cart_to_purchase": 127103,
+    "view_to_purchase": 107243
+  },
+  "session_view_to_cart_pct": 18.43,
+  "session_cart_to_purchase_pct": 12.81,
+  "session_overall_conversion_pct": 2.5
+}
